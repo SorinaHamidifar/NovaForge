@@ -10,7 +10,7 @@
 Main entry point for the CodeForge Powerhouse.
 """
 
-from core import forge,  
+from core import forge, rely
 
 
 def run():
